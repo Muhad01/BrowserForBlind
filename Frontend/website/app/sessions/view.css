@@ -1,0 +1,34 @@
+.cb-sessions,.cb-sessions *{box-sizing:border-box}
+.cb-sessions{--bg:#FAFAF9;--bg2:#F5F5F4;--card:#FFFFFF;--text:#252525;--muted:#6B6B6B;--border:#E7E5E4;--border-strong:#D6D3D1;--accent:#F97316;--accent2:#FF9F43;--accent-ink:#1C1917;--accent-text:#C2410C;--tint:#FFF7ED;--tint-line:#FED7AA;--ok:#15803D;--ok-bg:#F0FDF4;--warn:#B45309;--warn-bg:#FFFBEB;--err:#B91C1C;--err-bg:#FEF2F2;--shadow:0 1px 2px rgba(28,25,23,.05),0 6px 20px rgba(28,25,23,.06);--focus:#C2410C;background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;transition:background-color .3s ease,color .3s ease}
+.cb-sessions[data-theme="dark"]{--bg:#171717;--bg2:#202020;--card:#262626;--text:#FAFAF9;--muted:#A3A3A3;--border:#404040;--border-strong:#525252;--accent:#FB923C;--accent2:#FDBA74;--accent-ink:#1C1917;--accent-text:#FB923C;--tint:#2A1F17;--tint-line:#5C3A1C;--ok:#4ADE80;--ok-bg:#15261B;--warn:#FBBF24;--warn-bg:#2A2312;--err:#F87171;--err-bg:#2D1B1B;--shadow:0 1px 2px rgba(0,0,0,.35),0 10px 30px rgba(0,0,0,.3);--focus:#FDBA74}
+.cb-sessions a{color:inherit;text-decoration:none}
+.cb-sessions .link{color:var(--accent-text);text-decoration:underline;text-underline-offset:3px}
+.cb-sessions :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:8px}
+.cb-sessions .mono{font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.cb-sessions .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;font:600 15px/1 'Plus Jakarta Sans',system-ui,sans-serif;border:1px solid transparent;cursor:pointer;transition:background-color .15s ease,border-color .15s ease;white-space:nowrap}
+.cb-sessions .btn-primary{background:var(--accent);color:var(--accent-ink)}
+.cb-sessions .btn-primary:hover{background:var(--accent2)}
+.cb-sessions .btn-ghost{background:var(--card);color:var(--text);border-color:var(--border)}
+.cb-sessions .btn-ghost:hover{border-color:var(--border-strong);background:var(--bg2)}
+.cb-sessions .btn-quiet{background:transparent;color:var(--muted)}
+.cb-sessions .btn-quiet:hover{background:var(--bg2);color:var(--err)}
+.cb-sessions .icon-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer}
+.cb-sessions .icon-btn:hover{border-color:var(--border-strong);background:var(--bg2)}
+.cb-sessions .chip{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:0 10px;border-radius:6px;font-size:13px;font-weight:500;border:1px solid transparent;white-space:nowrap}
+.cb-sessions .chip-active{color:var(--ok);background:var(--ok-bg)}
+.cb-sessions .chip-inactive{color:var(--warn);background:var(--warn-bg)}
+.cb-sessions .chip-error{color:var(--err);background:var(--err-bg)}
+.cb-sessions .chip-closed{color:var(--muted);background:var(--bg2)}
+.cb-sessions .srow{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;padding:20px 24px;border-top:1px solid var(--border);transition:background-color .15s ease}
+.cb-sessions .srow:first-child{border-top:0}
+.cb-sessions .srow:hover{background:var(--bg2)}
+.cb-sessions .row-in{animation:rowin-sessions .3s ease both}
+@keyframes rowin-sessions{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.cb-sessions .table{width:100%;border-collapse:collapse;font-size:15px}
+.cb-sessions .table th{text-align:left;font-size:13px;font-weight:600;color:var(--muted);padding:12px 24px;border-bottom:1px solid var(--border);white-space:nowrap}
+.cb-sessions .table td{padding:16px 24px;border-bottom:1px solid var(--border);white-space:nowrap}
+.cb-sessions .table tr:last-child td{border-bottom:0}
+.cb-sessions .table tbody tr:hover td{background:var(--bg2)}
+@media (prefers-reduced-motion: reduce){.cb-sessions *{animation:none!important;transition:none!important}}
+/* Small screens: each table row becomes a card */
+@media (max-width: 720px){.cb-sessions .table{min-width:0!important}.cb-sessions .table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.cb-sessions .table,.cb-sessions .table tbody,.cb-sessions .table tr,.cb-sessions .table td{display:block;width:100%}.cb-sessions .table tr{padding:16px;border-bottom:1px solid var(--border)}.cb-sessions .table tbody tr:last-child{border-bottom:0}.cb-sessions .table td{padding:4px 0!important;border:0!important;max-width:none!important;white-space:normal!important}.cb-sessions .table td[data-label]{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px}.cb-sessions .table td[data-label]::before{content:attr(data-label);color:var(--muted);font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:13px;font-weight:600;flex-shrink:0}.cb-sessions .table td.td-main{padding-bottom:10px!important}.cb-sessions .table td.td-actions{text-align:left!important;padding-top:10px!important}.cb-sessions .table tbody tr:hover td{background:transparent}}
